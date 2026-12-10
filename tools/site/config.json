@@ -1,0 +1,13 @@
+{
+  "_note": "Site-wide settings for the Truth or Dare promo pages. Set play_url to the Google Play listing when Android ships and rebuild: the Google Play button, the FAQ answer, structured data and llms.txt switch over by themselves.",
+  "origin": "https://vasylhoban.github.io",
+  "base": "/truthordare/",
+  "app_store_id": "6825322565",
+  "app_store_url": "https://apps.apple.com/app/apple-store/id6825322565?pt=129640687&ct=site-{lang}&mt=8",
+  "app_store_plain": "https://apps.apple.com/app/id6825322565",
+  "play_url": null,
+  "play_plain": null,
+  "default_lang": "en",
+  "langs": ["en", "fr", "de", "it", "es", "nl", "pl", "uk"],
+  "updated": "2026-12-10"
+}

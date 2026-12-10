@@ -1,0 +1,165 @@
+{
+ "_source": "DTApp content/ (base + content/i18n), extracted 2026-12-10; {partner} is replaced with the page language's second sample name",
+ "cards": [
+  {
+   "id": "together-soft-t-mh04",
+   "type": "truth",
+   "level": "soft",
+   "timer": null,
+   "text": {
+    "en": "What in your home has been there \"temporarily\" for years now?",
+    "uk": "Що у вашому домі стоїть «тимчасово» вже кілька років?",
+    "fr": "Qu’est-ce qui, chez vous, est là « temporairement » depuis des années ?",
+    "de": "Was steht bei dir zu Hause schon seit Jahren „vorübergehend“ herum?",
+    "it": "Cosa c’è in casa vostra che da anni sta lì «provvisoriamente»?",
+    "es": "¿Qué hay en vuestra casa que lleva años ahí «de forma provisional»?",
+    "nl": "Wat staat er bij jullie thuis al jaren “tijdelijk”?",
+    "pl": "Co u was w domu stoi „tymczasowo” już od lat?"
+   }
+  },
+  {
+   "id": "friends-icebreaker-t-x0n2",
+   "type": "truth",
+   "level": "icebreaker",
+   "timer": null,
+   "text": {
+    "en": "You wake up and the world has frozen: you're the only one moving, and it stays that way until evening. What do you do?",
+    "uk": "Ти прокидаєшся, а світ завмер: рухаєшся лише ти, і так до вечора. Що робитимеш?",
+    "fr": "Tu te réveilles et le monde s’est figé : personne ne bouge à part toi, et ça dure jusqu’au soir. Tu fais quoi ?",
+    "de": "Du wachst auf, und die Welt ist erstarrt: Nur du bewegst dich, und das bleibt bis zum Abend so. Was machst du?",
+    "it": "Ti svegli e il mondo si è fermato: ti muovi soltanto tu, e resta così fino a sera. Che fai?",
+    "es": "Te despiertas y el mundo se ha congelado: nadie se mueve salvo tú, y así seguirá hasta que anochezca. ¿Qué haces?",
+    "nl": "Je wordt wakker en de wereld staat stil: jij bent de enige die beweegt, en dat blijft zo tot de avond. Wat doe je?",
+    "pl": "Budzisz się, a świat zamarł: tylko ty się ruszasz – i tak będzie aż do wieczora. Co robisz?"
+   }
+  },
+  {
+   "id": "friends-icebreaker-t-gp12",
+   "type": "truth",
+   "level": "icebreaker",
+   "timer": null,
+   "text": {
+    "en": "First impression: what does {partner} do for a living in a parallel universe?",
+    "uk": "За першим враженням: ким {partner} працює в паралельному всесвіті?",
+    "fr": "Première impression : dans un univers parallèle, {partner} fait quoi dans la vie ?",
+    "de": "Erster Eindruck: Was macht {partner} in einem Paralleluniversum beruflich?",
+    "it": "Prima impressione: in un universo parallelo, che lavoro fa {partner}?",
+    "es": "Primera impresión: ¿a qué se dedica {partner} en un universo paralelo?",
+    "nl": "Eerste indruk: wat doet {partner} in een parallel universum voor de kost?",
+    "pl": "Pierwsze wrażenie: czym {partner} zajmuje się zawodowo w równoległym wszechświecie?"
+   }
+  },
+  {
+   "id": "together-flirt-t-027",
+   "type": "truth",
+   "level": "flirt",
+   "timer": null,
+   "text": {
+    "en": "What hooked you about {partner} before either of you spoke?",
+    "uk": "Що в {partner} зачепило тебе ще до першого слова між вами?",
+    "fr": "Qu’est-ce qui t’a tapé dans l’œil chez {partner} avant même le premier mot entre vous ?",
+    "de": "Was hat dich an {partner} gepackt, noch bevor ein einziges Wort gefallen ist?",
+    "it": "Cosa ti ha colpito di {partner} prima ancora che vi rivolgeste la parola?",
+    "es": "¿Qué te enganchó de {partner} antes incluso de que os dijerais una palabra?",
+    "nl": "Waar viel je voor bij {partner}, nog voordat een van jullie iets had gezegd?",
+    "pl": "Zanim ktoś z was w ogóle się odezwał – co takiego ma w sobie {partner}, że od razu cię to wzięło?"
+   }
+  },
+  {
+   "id": "friends-icebreaker-t-pr72",
+   "type": "truth",
+   "level": "icebreaker",
+   "timer": null,
+   "text": {
+    "en": "Which movie or TV character is basically you?",
+    "uk": "Який персонаж із кіно чи серіалу — це ти?",
+    "fr": "Quel personnage de film ou de série te ressemble trait pour trait ?",
+    "de": "Welche Film- oder Serienfigur bist im Grunde du?",
+    "it": "Quale personaggio di un film o di una serie tv è praticamente il tuo clone?",
+    "es": "¿Qué personaje de película o de serie eres tú, en el fondo?",
+    "nl": "Welk personage uit een film of tv-serie ben jij gewoon?",
+    "pl": "Która postać z filmu albo serialu to w zasadzie ty?"
+   }
+  },
+  {
+   "id": "friends-icebreaker-d-i10",
+   "type": "dare",
+   "level": "icebreaker",
+   "timer": null,
+   "text": {
+    "en": "Thumb-wrestle {partner}. Until your next turn, the loser can only address the winner as \"Your Majesty.\"",
+    "uk": "Поборися з {partner} великими пальцями. Хто програв — до твого наступного ходу звертається до переможця лише «Ваша величносте».",
+    "fr": "Duel de pouces avec {partner}. Jusqu’à ton prochain tour, qui perd ne peut s’adresser à l’autre qu’en disant « Votre Majesté ».",
+    "de": "Daumencatchen mit {partner}. Bis du wieder dran bist, gilt: Wer verliert, spricht das Gegenüber nur noch mit „Eure Majestät“ an.",
+    "it": "Braccio di ferro con i pollici tra te e {partner}. Fino al tuo prossimo turno, chi perde può chiamare chi vince solo «Vostra Maestà».",
+    "es": "Pulso de pulgares con {partner}. Hasta tu próximo turno, quien pierda solamente puede llamar «Su Majestad» a quien gane.",
+    "nl": "Duimpje worstelen met {partner}. Tot je volgende beurt mag wie verliest de ander alleen nog aanspreken met “Uwe Majesteit”.",
+    "pl": "Pojedynek na kciuki: ty kontra {partner}. Kto przegra, aż do twojej następnej tury zwraca się do osoby, która wygrała, wyłącznie per „Wasza Królewska Mość”."
+   }
+  },
+  {
+   "id": "together-soft-d-w01",
+   "type": "dare",
+   "level": "soft",
+   "timer": 60,
+   "text": {
+    "en": "With a straight face, spend one minute proving to {partner} that pigeons are alien drones.",
+    "uk": "З серйозним обличчям за хвилину доведи {partner}, що голуби — це дрони прибульців.",
+    "fr": "Sans jamais perdre ton sérieux, tu as une minute pour prouver à {partner} que les pigeons sont des drones extraterrestres.",
+    "de": "Beweis {partner} eine Minute lang mit todernster Miene, dass Tauben Drohnen von Aliens sind.",
+    "it": "Con la faccia più seria del mondo, hai un minuto per dimostrare a {partner} che i piccioni sono droni alieni.",
+    "es": "Con cara de póker, dedica un minuto a demostrarle a {partner} que las palomas son drones extraterrestres.",
+    "nl": "Bewijs {partner} een minuut lang met een uitgestreken gezicht dat duiven buitenaardse drones zijn.",
+    "pl": "Z kamienną twarzą przez minutę udowadniaj {partner}, że gołębie to drony kosmitów."
+   }
+  },
+  {
+   "id": "together-flirt-d-r14",
+   "type": "dare",
+   "level": "flirt",
+   "timer": null,
+   "text": {
+    "en": "Roll {partner} up in a blanket like a burrito, then hug the whole thing.",
+    "uk": "Загорни {partner} у ковдру чи плед, як шаурму, — і обійми зверху.",
+    "fr": "Enroule {partner} dans une couverture ou un plaid comme un burrito, puis serre le tout dans tes bras.",
+    "de": "Wickle {partner} wie einen Burrito in eine Decke oder einen Überwurf und umarm dann das ganze Paket.",
+    "it": "Arrotola {partner} in una coperta o in un plaid come un burrito, poi abbraccia tutto il fagotto.",
+    "es": "Enrolla a {partner} en una manta como un burrito y luego abraza el burrito entero.",
+    "nl": "Rol {partner} als een burrito in een deken – en knuffel daarna de hele burrito.",
+    "pl": "Zawiń {partner} w koc jak naleśnik, a potem przytul całe zawiniątko."
+   }
+  },
+  {
+   "id": "friends-party-d-g56",
+   "type": "dare",
+   "level": "party",
+   "timer": 20,
+   "text": {
+    "en": "Make {partner} laugh in 20 seconds — no words, no touching.",
+    "uk": "Розсміши {partner} за 20 секунд — без слів і без дотиків.",
+    "fr": "Fais rire {partner} en 20 secondes – sans un mot et sans contact.",
+    "de": "Bring {partner} innerhalb von 20 Sekunden zum Lachen – ohne Worte, ohne Berührung.",
+    "it": "Fai ridere {partner} in 20 secondi – senza parole e senza toccare.",
+    "es": "Haz reír a {partner} en 20 segundos, sin palabras y sin contacto físico.",
+    "nl": "Maak {partner} binnen 20 seconden aan het lachen – zonder woorden en zonder aanraken.",
+    "pl": "Rozśmiesz {partner} w 20 sekund – bez słów i bez dotykania."
+   }
+  },
+  {
+   "id": "friends-icebreaker-d-n12",
+   "type": "dare",
+   "level": "party",
+   "timer": null,
+   "text": {
+    "en": "Tell {partner} what pose to strike for their own statue — then solemnly read out the plaque.",
+    "uk": "{partner} позує для власного пам'ятника: скажи, у якій позі стояти, — і урочисто зачитай напис на постаменті.",
+    "fr": "Indique à {partner} quelle pose prendre pour sa propre statue – puis lis solennellement l’inscription de la plaque.",
+    "de": "Dirigier {partner} in die perfekte Denkmalspose – und lies dann feierlich die Inschrift auf dem Sockel vor.",
+    "it": "Spiega a {partner} in che posa mettersi per la statua in suo onore – poi leggi solennemente la targa.",
+    "es": "{partner} va a tener su propia estatua: dile cómo tiene que posar y después lee con toda solemnidad el texto de la placa.",
+    "nl": "Bepaal in welke pose {partner} model staat voor een eigen standbeeld – en lees daarna plechtig de tekst op de sokkel voor.",
+    "pl": "{partner} pozuje do własnego pomnika: powiedz, jaką pozę ma przyjąć – a potem uroczyście odczytaj napis na tabliczce."
+   }
+  }
+ ]
+}

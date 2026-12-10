@@ -1,0 +1,61 @@
+# Truth or Dare: Nothing to Hide
+
+> A Truth or Dare party game for iPhone, for a first date, a couple, or a group of 2–8 friends, played on one phone. 500+ cards in every mode, levels you choose yourselves, points and a winner. Adults only (18+).
+
+- App Store: https://apps.apple.com/app/id6825322565
+- Platforms: iPhone, iOS 18 or later (Android version in the works)
+- Price: free download; a weekly or yearly subscription opens every level, both with a 3-day free trial (auto-renewing)
+- No ads, no account
+- 22 languages: English, Ukrainian, German, French, Italian, Spanish (Spain and Mexico), Dutch, Polish, Portuguese, Swedish, Norwegian, Danish, Finnish, Czech, Slovak, Slovenian, Croatian, Romanian, Hungarian, Greek, Russian
+- Local App Store names: Action ou vérité : sans filtre; Durven of waarheid: open kaart; Obbligo o verità: senza filtri; Prawda czy wyzwanie: szczerze; Truth or Dare: Nothing to Hide; Verdad o reto: sin secretos; Wahrheit oder Pflicht: Ehrlich; Правда чи дія: без секретів
+
+## Modes and levels
+
+- For two (2 players): asks how long you have known each other — "Just started" deals cards for first dates, "A couple" for partners already together. Levels: Warm-up, Flirt, Hot.
+- With friends (2–8 players): Icebreaker, Party, Extreme.
+- Levels are picked by the players and can be mixed; the game never raises the level by itself.
+- Points: truth +1, dare +2, skip 0. "Let fate decide" picks truth or dare. Some dares have a timer.
+- Any card can be skipped, no explanation and no penalty; before every game the players agree to play only with everyone's consent.
+
+## Pages
+
+- [English — Truth or Dare: Nothing to Hide](https://vasylhoban.github.io/truthordare/)
+- [Français — Action ou vérité : sans filtre](https://vasylhoban.github.io/truthordare/fr/)
+- [Deutsch — Wahrheit oder Pflicht: Ehrlich](https://vasylhoban.github.io/truthordare/de/)
+- [Italiano — Obbligo o verità: senza filtri](https://vasylhoban.github.io/truthordare/it/)
+- [Español — Verdad o reto: sin secretos](https://vasylhoban.github.io/truthordare/es/)
+- [Nederlands — Durven of waarheid: open kaart](https://vasylhoban.github.io/truthordare/nl/)
+- [Polski — Prawda czy wyzwanie: szczerze](https://vasylhoban.github.io/truthordare/pl/)
+- [Українська — Правда чи дія: без секретів](https://vasylhoban.github.io/truthordare/uk/)
+- [Privacy Policy](https://vasylhoban.github.io/truthordare/privacy/)
+- [Terms of Use](https://vasylhoban.github.io/truthordare/terms/)
+- [Support](https://vasylhoban.github.io/truthordare/support/)
+
+## FAQ
+
+### What is Truth or Dare: Nothing to Hide?
+A Truth or Dare game for iPhone for a first date, a couple, or a group of 2–8 friends. You play on one phone: over 500 cards in every mode, from easy conversation to bolder questions, with points and a winner at the end.
+
+### How many people can play?
+“For two” is for 2 players. “With friends” is for 2 to 8 players. Everyone shares one phone.
+
+### Does it work for a first date?
+Yes. In “For two” the game asks how long you’ve known each other: “Just started” deals cards for first dates, and “A couple” deals cards for partners already together.
+
+### How bold do the cards get?
+You choose. For two there are Warm-up, Flirt and Hot; with friends, Icebreaker, Party and Extreme. Pick one level or mix several — the game never raises the level on its own.
+
+### Is it free?
+The download is free. A weekly or yearly subscription opens every level in every mode, and both start with a 3-day free trial. The subscription renews automatically unless you cancel at least 24 hours before the period ends. The price for your country is shown in the App Store.
+
+### Can we skip a card?
+Any card, any time, with no explanation and no penalty — a skip simply scores 0. Before every game the players agree to play only with everyone’s consent.
+
+### Which languages are there?
+22: English, Ukrainian, German, French, Italian, Spanish (Spain and Mexico), Dutch, Polish, Portuguese, Swedish, Norwegian, Danish, Finnish, Czech, Slovak, Slovenian, Croatian, Romanian, Hungarian, Greek and Russian.
+
+### Is there an Android version?
+Right now the game is on iPhone (iOS 18 or later). The Android version is in the works.
+
+### Who is it for?
+Adults only, 18+. The lighter levels are just fun questions and silly dares; the bolder ones are for those who are ready.
